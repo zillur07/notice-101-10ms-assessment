@@ -1,0 +1,17 @@
+{
+  "notices_title": "Notices",
+  "filter_all": "All",
+  "filter_unread": "Unread",
+  "mark_all_read": "Mark all read",
+  "could_not_mark_read": "Couldn't mark as read",
+  "could_not_load": "Couldn't load notices. Check your connection and try again.",
+  "retry": "Retry",
+  "no_notices_yet": "No notices yet",
+  "all_caught_up": "You're all caught up",
+  "cat_classes": "Classes",
+  "cat_exams": "Exams",
+  "cat_general": "General",
+  "switch_language": "Switch language",
+  "debug_fail_next_save": "Arm next save failure",
+  "debug_save_armed": "Next save will fail to test rollback"
+}

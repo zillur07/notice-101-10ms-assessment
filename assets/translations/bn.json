@@ -1,0 +1,17 @@
+{
+  "notices_title": "নোটিসসমূহ",
+  "filter_all": "সবগুলো",
+  "filter_unread": "অপঠিত",
+  "mark_all_read": "সব পঠিত করুন",
+  "could_not_mark_read": "পঠিত হিসেবে মার্ক করা যায়নি",
+  "could_not_load": "নোটিস লোড করা যায়নি। সংযোগ যাচাই করে আবার চেষ্টা করুন।",
+  "retry": "আবার চেষ্টা করুন",
+  "no_notices_yet": "এখনো কোনো নোটিস নেই",
+  "all_caught_up": "সব অপঠিত নোটিস দেখা হয়ে গেছে",
+  "cat_classes": "ক্লাস",
+  "cat_exams": "পরীক্ষা",
+  "cat_general": "সাধারণ",
+  "switch_language": "ভাষা পরিবর্তন",
+  "debug_fail_next_save": "পরবর্তী সেভ ব্যর্থ করার সুইচ",
+  "debug_save_armed": "রোলব্যাক যাচাইয়ের জন্য পরবর্তী সেভ ব্যর্থ হবে"
+}
